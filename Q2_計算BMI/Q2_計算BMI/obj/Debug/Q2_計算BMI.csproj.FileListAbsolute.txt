@@ -1,0 +1,10 @@
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\bin\Debug\Q2_計算BMI.exe.config
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\bin\Debug\Q2_計算BMI.exe
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\bin\Debug\Q2_計算BMI.pdb
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\obj\Debug\Q2_計算BMI.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\obj\Debug\Q2_計算BMI.Form1.resources
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\obj\Debug\Q2_計算BMI.Properties.Resources.resources
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\obj\Debug\Q2_計算BMI.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\obj\Debug\Q2_計算BMI.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\obj\Debug\Q2_計算BMI.exe
+C:\Users\user\Desktop\Q2_計算BMI\Q2_計算BMI\obj\Debug\Q2_計算BMI.pdb
